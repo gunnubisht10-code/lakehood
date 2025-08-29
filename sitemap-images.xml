@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://plumbinglakewoodco.com/</loc>
+    <image:image>
+      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-plumber-hero.png</image:loc>
+      <image:title>Professional Plumber in Lakewood Colorado</image:title>
+      <image:caption>Licensed plumbing expert providing emergency repairs and drain cleaning in Lakewood, CO</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-drain-cleaning-service.png</image:loc>
+      <image:title>Drain Cleaning Service Lakewood CO</image:title>
+      <image:caption>Professional drain cleaning and unclogging services for Lakewood homes and businesses</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-water-heater-repair.png</image:loc>
+      <image:title>Water Heater Repair Lakewood Colorado</image:title>
+      <image:caption>Expert water heater repair and replacement services in Lakewood, CO</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://plumbinglakewoodco.com/about.html</loc>
+    <image:image>
+      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-plumbing-team.png</image:loc>
+      <image:title>Lakewood Plumbing Team</image:title>
+      <image:caption>Licensed and insured plumbing professionals serving Lakewood, CO</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://plumbinglakewoodco.com/contact.html</loc>
+    <image:image>
+      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-plumbing-truck.png</image:loc>
+      <image:title>Plumbing Service Truck Lakewood CO</image:title>
+      <image:caption>Professional plumbing service vehicle ready for emergency calls in Lakewood</image:caption>
+    </image:image>
+  </url>
+</urlset>

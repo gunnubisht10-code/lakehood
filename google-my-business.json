@@ -1,0 +1,30 @@
+{
+  "name": "Plumbing Lakewood & Drain Clean Expert",
+  "address": {
+    "streetAddress": "551 S Newland St",
+    "addressLocality": "Lakewood",
+    "addressRegion": "CO",
+    "postalCode": "80226",
+    "addressCountry": "USA"
+  },
+  "telephone": "+1 (720) 918-2727",
+  "email": "stev@plumbinglakewoodco.com",
+  "url": "https://plumbinglakewoodco.com",
+  "openingHours": "24/7",
+  "categories": ["Plumber", "Emergency Plumbing Service", "Drain Cleaning Service"],
+  "serviceArea": ["Lakewood, CO", "Belmar", "Green Mountain", "Edgewater", "Applewood", "Sloan's Lake", "Denver West"],
+  "attributes": {
+    "wheelchairAccessible": true,
+    "emergencyService": true,
+    "licensedAndInsured": true,
+    "sameDayService": true
+  },
+  "description": "Professional plumbing services in Lakewood, CO. Emergency repairs, drain cleaning, water heater service, leak detection, and sewer line repair. Licensed, insured, and available 24/7.",
+  "photos": [
+    "/assets/images/lakewood-plumber-hero.png",
+    "/assets/images/lakewood-plumbing-team.png",
+    "/assets/images/lakewood-plumbing-truck.png",
+    "/assets/images/lakewood-drain-cleaning-service.png",
+    "/assets/images/lakewood-water-heater-repair.png"
+  ]
+}

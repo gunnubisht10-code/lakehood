@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://plumbinglakewoodco.com/sitemap.xml
+Sitemap: https://plumbinglakewoodco.com/sitemap-images.xml
