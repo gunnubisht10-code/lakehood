@@ -1,0 +1,68 @@
+{
+  "businessName": "Plumbing Lakewood & Drain Clean Expert",
+  "address": {
+    "street": "551 S Newland St",
+    "city": "Lakewood",
+    "state": "CO",
+    "zipCode": "80226",
+    "country": "United States"
+  },
+  "phone": "(720) 918-2727",
+  "website": "https://plumbinglakewoodco.com",
+  "email": "stev@plumbinglakewoodco.com",
+  "businessCategory": "Plumbers",
+  "industryCode": "238220",
+  "businessDescription": "Plumbing Lakewood & Drain Clean Expert provides professional plumbing and drain cleaning services to residential and commercial customers in Lakewood, Colorado and surrounding areas. We specialize in emergency repairs, water heater installation, pipe repair, drain cleaning, and all general plumbing services.",
+  "yearEstablished": "2020",
+  "numberOfEmployees": "1-4",
+  "businessHours": {
+    "monday": "06:00-22:00",
+    "tuesday": "06:00-22:00",
+    "wednesday": "06:00-22:00",
+    "thursday": "06:00-22:00",
+    "friday": "06:00-22:00",
+    "saturday": "07:00-20:00",
+    "sunday": "08:00-18:00"
+  },
+  "serviceArea": [
+    "Lakewood, CO",
+    "Belmar, CO",
+    "Green Mountain, CO",
+    "Edgewater, CO",
+    "Applewood, CO",
+    "Sloan's Lake, CO",
+    "Denver West, CO"
+  ],
+  "services": [
+    "Emergency Plumbing Repair",
+    "Drain Cleaning Services",
+    "Water Heater Installation and Repair",
+    "Pipe Repair and Replacement",
+    "Sewer Line Cleaning",
+    "Toilet Repair and Installation",
+    "Faucet Repair and Installation",
+    "Leak Detection and Repair",
+    "Garbage Disposal Repair",
+    "Bathroom and Kitchen Plumbing"
+  ],
+  "licenses": [
+    {
+      "type": "Plumbing License",
+      "state": "Colorado",
+      "status": "Active"
+    }
+  ],
+  "insurance": {
+    "generalLiability": true,
+    "workersCompensation": true,
+    "bonded": true
+  },
+  "paymentMethods": ["Cash", "Check", "Credit Cards", "Debit Cards"],
+  "specialties": [
+    "24/7 Emergency Service",
+    "Same Day Service",
+    "Free Estimates",
+    "Licensed and Insured",
+    "Residential and Commercial Services"
+  ]
+}

@@ -1,5 +1,20 @@
 User-agent: *
 Allow: /
 
+# Sitemaps
 Sitemap: https://plumbinglakewoodco.com/sitemap.xml
 Sitemap: https://plumbinglakewoodco.com/sitemap-images.xml
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
+
+# Allow important files
+Allow: /js/
+Allow: /css/
+Allow: /images/
+Allow: /*.html$
+
+# Crawl delay for respectful crawling
+Crawl-delay: 1

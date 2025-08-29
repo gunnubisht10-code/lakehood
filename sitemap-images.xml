@@ -1,38 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://plumbinglakewoodco.com/</loc>
     <image:image>
-      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-plumber-hero.png</image:loc>
-      <image:title>Professional Plumber in Lakewood Colorado</image:title>
-      <image:caption>Licensed plumbing expert providing emergency repairs and drain cleaning in Lakewood, CO</image:caption>
+      <image:loc>https://hebbkx1anhila5yf.public.blob.vercel-storage.com/what-are-the-different-types-of-plumbers-blog-inline-image-service-and-repair-plumber.jpg-CKMsXhz7AU00A1r70un9k2VhTHKbZ3.jpeg</image:loc>
+      <image:caption>Emergency plumber fixing pipes in Lakewood Colorado</image:caption>
+      <image:title>Emergency Plumbing Service Lakewood CO</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-drain-cleaning-service.png</image:loc>
-      <image:title>Drain Cleaning Service Lakewood CO</image:title>
-      <image:caption>Professional drain cleaning and unclogging services for Lakewood homes and businesses</image:caption>
+      <image:loc>https://hebbkx1anhila5yf.public.blob.vercel-storage.com/plumber-service..jpg-9beUIl2uYDdwZALMzRApq0jaXgt0g8.jpeg</image:loc>
+      <image:caption>Professional drain cleaning service in Lakewood CO</image:caption>
+      <image:title>Drain Cleaning Lakewood Colorado</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-water-heater-repair.png</image:loc>
-      <image:title>Water Heater Repair Lakewood Colorado</image:title>
-      <image:caption>Expert water heater repair and replacement services in Lakewood, CO</image:caption>
+      <image:loc>https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Gas%2BPlumbing%2Bservices%2Bin%2Btexas-1920w-0Apv56T0X1Jo4g1tIKONocLDxt6dQQ.webp</image:loc>
+      <image:caption>Water heater repair and installation Lakewood Colorado</image:caption>
+      <image:title>Water Heater Service Lakewood CO</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://plumbinglakewoodco.com/services.html</loc>
+    <image:image>
+      <image:loc>https://hebbkx1anhila5yf.public.blob.vercel-storage.com/OIP%20%281%29-XgUXUVsTm5xod83E9q7uzbvBTOlpRa.webp</image:loc>
+      <image:caption>Pipe repair and replacement service in Lakewood CO</image:caption>
+      <image:title>Pipe Repair Lakewood Colorado</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hebbkx1anhila5yf.public.blob.vercel-storage.com/OIP-Rxj8fuoH52VxgVKN3DXNZWAWWcsNAa.webp</image:loc>
+      <image:caption>Bathroom plumbing installation and repair Lakewood Colorado</image:caption>
+      <image:title>Bathroom Plumbing Lakewood CO</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Plumbing-Services-Plumbing-Tools-The-Plumbing-Doctor.jpg-5sepDcF03MpJ8OJ3t4LuA3J320318n.jpeg</image:loc>
+      <image:caption>Kitchen plumbing services and fixture installation Lakewood CO</image:caption>
+      <image:title>Kitchen Plumbing Lakewood Colorado</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://plumbinglakewoodco.com/about.html</loc>
     <image:image>
-      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-plumbing-team.png</image:loc>
-      <image:title>Lakewood Plumbing Team</image:title>
-      <image:caption>Licensed and insured plumbing professionals serving Lakewood, CO</image:caption>
+      <image:loc>https://hebbkx1anhila5yf.public.blob.vercel-storage.com/3287-LVGUePxz3N83DGp3CJd11mGI1POqsH.webp</image:loc>
+      <image:caption>Professional plumbing tools and equipment used by Lakewood plumbing experts</image:caption>
+      <image:title>Professional Plumbing Tools Lakewood CO</image:title>
     </image:image>
-  </url>
-  <url>
-    <loc>https://plumbinglakewoodco.com/contact.html</loc>
     <image:image>
-      <image:loc>https://plumbinglakewoodco.com/assets/images/lakewood-plumbing-truck.png</image:loc>
-      <image:title>Plumbing Service Truck Lakewood CO</image:title>
-      <image:caption>Professional plumbing service vehicle ready for emergency calls in Lakewood</image:caption>
+      <image:loc>https://hebbkx1anhila5yf.public.blob.vercel-storage.com/hands-plumber-work-bathroom-plumbing-repair-service-leak-water-repair-plumbing_106035-63-4OPuyTQbfeopBxwAjgEhfPGXV2fWFF.avif</image:loc>
+      <image:caption>Fixture installation and plumbing repairs Lakewood CO</image:caption>
+      <image:title>Plumbing Fixture Installation Lakewood Colorado</image:title>
     </image:image>
   </url>
 </urlset>

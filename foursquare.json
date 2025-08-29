@@ -1,0 +1,81 @@
+{
+  "name": "Plumbing Lakewood & Drain Clean Expert",
+  "address": {
+    "address": "551 S Newland St",
+    "city": "Lakewood",
+    "state": "CO",
+    "postalCode": "80226",
+    "country": "US"
+  },
+  "contact": {
+    "phone": "+17209182727",
+    "formattedPhone": "(720) 918-2727",
+    "website": "https://plumbinglakewoodco.com",
+    "email": "stev@plumbinglakewoodco.com"
+  },
+  "categories": [
+    {
+      "name": "Plumber",
+      "primary": true
+    },
+    {
+      "name": "Emergency Service"
+    },
+    {
+      "name": "Drain Cleaning"
+    }
+  ],
+  "description": "Expert plumbing and drain cleaning services in Lakewood, CO. Emergency repairs, water heater installation, pipe repair, and professional drain cleaning. Licensed and insured plumbers serving Lakewood and surrounding areas.",
+  "hours": {
+    "status": "Open",
+    "timeframes": [
+      {
+        "days": "Mon-Fri",
+        "open": [
+          {
+            "start": "0600",
+            "end": "2200"
+          }
+        ]
+      },
+      {
+        "days": "Sat",
+        "open": [
+          {
+            "start": "0700",
+            "end": "2000"
+          }
+        ]
+      },
+      {
+        "days": "Sun",
+        "open": [
+          {
+            "start": "0800",
+            "end": "1800"
+          }
+        ]
+      }
+    ]
+  },
+  "attributes": {
+    "groups": [
+      {
+        "type": "payment",
+        "name": "Credit Cards",
+        "summary": "Credit Cards"
+      },
+      {
+        "type": "service",
+        "name": "Emergency Service",
+        "summary": "24/7 Emergency Service"
+      }
+    ]
+  },
+  "tips": [
+    "Professional plumbing services with same-day availability",
+    "Licensed and insured plumbers",
+    "Free estimates on all major repairs",
+    "Serving Lakewood, Belmar, and Green Mountain areas"
+  ]
+}

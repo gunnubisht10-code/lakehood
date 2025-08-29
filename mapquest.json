@@ -1,0 +1,66 @@
+{
+  "name": "Plumbing Lakewood & Drain Clean Expert",
+  "address": {
+    "street": "551 S Newland St",
+    "city": "Lakewood",
+    "state": "CO",
+    "postalCode": "80226",
+    "country": "US"
+  },
+  "phone": "(720) 918-2727",
+  "website": "https://plumbinglakewoodco.com",
+  "email": "stev@plumbinglakewoodco.com",
+  "category": "Plumbing Services",
+  "subcategory": "Emergency Plumber",
+  "description": "Professional plumbing and drain cleaning services in Lakewood, Colorado. Emergency repairs, water heater installation, pipe repair, and drain cleaning. Licensed and insured plumbers serving Lakewood and surrounding areas.",
+  "businessHours": [
+    {
+      "day": "Monday",
+      "hours": "6:00 AM - 10:00 PM"
+    },
+    {
+      "day": "Tuesday",
+      "hours": "6:00 AM - 10:00 PM"
+    },
+    {
+      "day": "Wednesday",
+      "hours": "6:00 AM - 10:00 PM"
+    },
+    {
+      "day": "Thursday",
+      "hours": "6:00 AM - 10:00 PM"
+    },
+    {
+      "day": "Friday",
+      "hours": "6:00 AM - 10:00 PM"
+    },
+    {
+      "day": "Saturday",
+      "hours": "7:00 AM - 8:00 PM"
+    },
+    {
+      "day": "Sunday",
+      "hours": "8:00 AM - 6:00 PM"
+    }
+  ],
+  "services": [
+    "Emergency Plumbing",
+    "Drain Cleaning",
+    "Water Heater Repair",
+    "Pipe Installation",
+    "Sewer Cleaning",
+    "Toilet Repair",
+    "Faucet Repair",
+    "Leak Detection"
+  ],
+  "serviceArea": [
+    "Lakewood, CO",
+    "Belmar, CO",
+    "Green Mountain, CO",
+    "Edgewater, CO",
+    "Applewood, CO",
+    "Sloan's Lake, CO",
+    "Denver West, CO"
+  ],
+  "features": ["24/7 Emergency Service", "Licensed & Insured", "Free Estimates", "Same Day Service"]
+}

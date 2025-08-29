@@ -1,0 +1,71 @@
+{
+  "name": "Plumbing Lakewood & Drain Clean Expert",
+  "address": "551 S Newland St, Lakewood, CO 80226",
+  "phone": "(720) 918-2727",
+  "website": "https://plumbinglakewoodco.com",
+  "email": "stev@plumbinglakewoodco.com",
+  "categories": [
+    "Plumbing",
+    "Drain Cleaning Service",
+    "Water Heater Installation/Repair",
+    "Emergency Services",
+    "Commercial Plumbing Services",
+    "Residential Plumbing",
+    "Sewer Repair",
+    "Bathroom Remodeling",
+    "Gas Inspection",
+    "Hydro Jetting Service"
+  ],
+  "description": "Professional plumbing services in Lakewood, CO. We specialize in 24/7 emergency plumbing services, drain cleaning service, water heater installation and repair, toilet installation and repair, shower installation and repair, tap installation and repair, waste disposal installation and repair, outdoor plumbing system repair, plumbing leak detection and repair, sewer line install, hydro jetting service, gas inspection and repair, bathroom remodeling, commercial plumbing services, and all residential plumbing needs. Licensed, insured, and serving the Lakewood community with reliable, affordable plumbing solutions including yearly inspections and thermal imaging services.",
+  "hours": {
+    "mon": "6:00 AM - 10:00 PM",
+    "tue": "6:00 AM - 10:00 PM",
+    "wed": "6:00 AM - 10:00 PM",
+    "thu": "6:00 AM - 10:00 PM",
+    "fri": "6:00 AM - 10:00 PM",
+    "sat": "7:00 AM - 8:00 PM",
+    "sun": "8:00 AM - 6:00 PM"
+  },
+  "serviceArea": "Lakewood, Belmar, Green Mountain, Edgewater, Applewood, Sloan's Lake, Denver West",
+  "specialties": [
+    "24/7 Emergency Plumbing Services",
+    "Professional Drain Cleaning Service",
+    "Water Heater Installation & Repair",
+    "Pipe Repair & Replacement",
+    "Sewer Line Services",
+    "Toilet Installation & Repair",
+    "Shower Installation & Repair",
+    "Tap Installation & Repair",
+    "Waste Disposal Installation & Repair",
+    "Outdoor Plumbing System Repair",
+    "Plumbing Leak Detection & Repair",
+    "Bathroom Remodeling",
+    "Commercial Plumbing Services",
+    "Fixture Repair",
+    "Gas Inspection & Repair",
+    "Hydro Jetting Service",
+    "Kitchen Faucet Install",
+    "Main Line Drain Clog",
+    "Sewer Camera Inspection",
+    "Hot Water System",
+    "Tankless Systems",
+    "Water Service Repair",
+    "Plumbing Inspections",
+    "Yearly Inspections",
+    "Thermal Imaging"
+  ],
+  "attributes": {
+    "accepts_credit_cards": true,
+    "wheelchair_accessible": true,
+    "offers_emergency_services": true,
+    "licensed_and_insured": true,
+    "free_estimates": true,
+    "same_day_service": true
+  },
+  "photos": [
+    "plumber-lakewood-service.jpg",
+    "drain-cleaning-lakewood.jpg",
+    "water-heater-installation.jpg",
+    "emergency-plumbing-repair.jpg"
+  ]
+}

@@ -1,22 +1,30 @@
 {
   "name": "Plumbing Lakewood & Drain Clean Expert",
   "short_name": "Plumbing Lakewood",
-  "description": "Professional plumbing services in Lakewood, CO. Emergency repairs, drain cleaning, water heater service.",
+  "description": "Professional plumbing services in Lakewood, Colorado. 24/7 emergency repairs, drain cleaning, water heater installation.",
   "start_url": "/",
-  "scope": "/",
   "display": "standalone",
-  "theme_color": "#0ea5e9",
   "background_color": "#ffffff",
+  "theme_color": "#1e40af",
+  "orientation": "portrait-primary",
   "icons": [
     {
-      "src": "/assets/images/icons/android-chrome-192x192.png",
+      "src": "/images/icon-192.png",
       "sizes": "192x192",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "src": "/assets/images/icons/android-chrome-512x512.png",
+      "src": "/images/icon-512.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
-  ]
+  ],
+  "categories": ["business", "utilities"],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "related_applications": [],
+  "prefer_related_applications": false
 }

@@ -1,0 +1,52 @@
+{
+  "name": "Plumbing Lakewood & Drain Clean Expert",
+  "about": "Professional plumbing and drain cleaning services in Lakewood, Colorado. We provide emergency repairs, water heater installation, pipe repair, and comprehensive drain cleaning services. Licensed, insured, and committed to serving the Lakewood community with reliable plumbing solutions.",
+  "address": {
+    "street": "551 S Newland St",
+    "city": "Lakewood",
+    "state": "CO",
+    "zip": "80226",
+    "country": "United States"
+  },
+  "phone": "(720) 918-2727",
+  "website": "https://plumbinglakewoodco.com",
+  "email": "stev@plumbinglakewoodco.com",
+  "category": "Plumber",
+  "hours": {
+    "monday": "6:00 AM - 10:00 PM",
+    "tuesday": "6:00 AM - 10:00 PM",
+    "wednesday": "6:00 AM - 10:00 PM",
+    "thursday": "6:00 AM - 10:00 PM",
+    "friday": "6:00 AM - 10:00 PM",
+    "saturday": "7:00 AM - 8:00 PM",
+    "sunday": "8:00 AM - 6:00 PM"
+  },
+  "services": [
+    "Emergency Plumbing Repair",
+    "Professional Drain Cleaning",
+    "Water Heater Installation & Repair",
+    "Pipe Repair & Replacement",
+    "Sewer Line Cleaning",
+    "Bathroom Plumbing Services",
+    "Kitchen Plumbing Services",
+    "Leak Detection & Repair"
+  ],
+  "serviceAreas": [
+    "Lakewood, CO",
+    "Belmar, CO",
+    "Green Mountain, CO",
+    "Edgewater, CO",
+    "Applewood, CO",
+    "Sloan's Lake, CO",
+    "Denver West, CO"
+  ],
+  "specialties": [
+    "24/7 Emergency Service",
+    "Licensed & Insured Plumbers",
+    "Free Estimates",
+    "Same Day Service Available",
+    "Residential & Commercial"
+  ],
+  "paymentMethods": ["Cash", "Credit Cards", "Checks"],
+  "mission": "To provide reliable, professional plumbing services to the Lakewood community with honest pricing, quality workmanship, and exceptional customer service."
+}

@@ -1,0 +1,48 @@
+{
+  "businessName": "Plumbing Lakewood & Drain Clean Expert",
+  "ownerName": "Steve",
+  "address": {
+    "street": "551 S Newland St",
+    "city": "Lakewood",
+    "state": "Colorado",
+    "zipCode": "80226"
+  },
+  "phone": "(720) 918-2727",
+  "email": "stev@plumbinglakewoodco.com",
+  "website": "https://plumbinglakewoodco.com",
+  "category": "Plumber",
+  "serviceType": "Professional Services",
+  "description": "Local Lakewood plumber providing emergency repairs, drain cleaning, water heater installation, and all residential plumbing services. Licensed, insured, and committed to serving our Lakewood neighbors with honest, reliable plumbing solutions.",
+  "serviceAreas": ["Lakewood", "Belmar", "Green Mountain", "Edgewater", "Applewood", "Sloan's Lake", "Denver West"],
+  "services": [
+    "Emergency Plumbing Repair",
+    "Drain Cleaning & Unclogging",
+    "Water Heater Installation & Repair",
+    "Pipe Repair & Replacement",
+    "Toilet Repair & Installation",
+    "Faucet Repair & Installation",
+    "Sewer Line Cleaning",
+    "Leak Detection & Repair",
+    "Garbage Disposal Repair",
+    "Bathroom Plumbing"
+  ],
+  "businessHours": {
+    "monday": "6:00 AM - 10:00 PM",
+    "tuesday": "6:00 AM - 10:00 PM",
+    "wednesday": "6:00 AM - 10:00 PM",
+    "thursday": "6:00 AM - 10:00 PM",
+    "friday": "6:00 AM - 10:00 PM",
+    "saturday": "7:00 AM - 8:00 PM",
+    "sunday": "8:00 AM - 6:00 PM"
+  },
+  "specialties": [
+    "24/7 Emergency Service",
+    "Same Day Service Available",
+    "Licensed & Insured",
+    "Free Estimates",
+    "Local Lakewood Business",
+    "Residential & Commercial"
+  ],
+  "paymentMethods": ["Cash", "Credit Cards", "Checks"],
+  "neighborhoodFocus": "Proudly serving the Lakewood community with reliable, professional plumbing services. We understand local plumbing challenges and are committed to being your trusted neighborhood plumber."
+}
